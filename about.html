@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - PlantCare AI</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+/* Navbar */
+nav{
+    background:white;
+    padding:15px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+nav h2{
+    color:#1aa260;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+.btn{
+    background:#1aa260;
+    color:white;
+    padding:8px 16px;
+    border-radius:6px;
+}
+
+/* Header */
+.header{
+    text-align:center;
+    padding:60px 20px 30px;
+}
+
+.header h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.header p{
+    color:#666;
+}
+
+/* Mission Section */
+.mission{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:40px;
+    padding:50px 10%;
+}
+
+.mission-text{
+    flex:1;
+}
+
+.mission-text h2{
+    margin-bottom:15px;
+    color:#1aa260;
+}
+
+.mission-img{
+    flex:1;
+}
+
+.mission-img img{
+    width:100%;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* How It Works */
+.how{
+    text-align:center;
+    padding:60px 10%;
+    background:white;
+}
+
+.steps{
+    display:flex;
+    justify-content:space-around;
+    margin-top:40px;
+}
+
+.step{
+    width:250px;
+}
+
+.step-number{
+    background:#1aa260;
+    color:white;
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:auto;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+/* AI Model */
+.model{
+    padding:60px 10%;
+    text-align:center;
+}
+
+.model-box{
+    display:flex;
+    justify-content:space-around;
+    margin-top:40px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    width:220px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* Benefits */
+.benefits{
+    background:white;
+    padding:60px 10%;
+    text-align:center;
+}
+
+.benefit-box{
+    display:flex;
+    justify-content:space-around;
+    margin-top:40px;
+}
+
+.benefit{
+    width:220px;
+}
+
+.benefit img{
+    width:60px;
+    margin-bottom:10px;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#1aa260;
+    color:white;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h2>PlantCare AI</h2>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#" class="btn">Get Started</a></li>
+    </ul>
+</nav>
+
+<!-- Header -->
+<section class="header">
+    <h1>About Our Technology</h1>
+    <p>Transforming agriculture with artificial intelligence</p>
+</section>
+
+<!-- Mission -->
+<section class="mission">
+    <div class="mission-text">
+        <h2>Our Mission</h2>
+        <p>
+            We are committed to revolutionizing plant health management
+            through cutting-edge artificial intelligence. Our goal is to
+            empower farmers and gardeners with fast, accurate plant disease detection.
+        </p>
+    </div>
+    <div class="mission-img">
+        <img src="https://images.unsplash.com/photo-1589927986089-35812388d1f4" alt="Plant AI">
+    </div>
+</section>
+
+<!-- How It Works -->
+<section class="how">
+    <h2>How It Works</h2>
+    <div class="steps">
+        <div class="step">
+            <div class="step-number">1</div>
+            <h3>Upload Image</h3>
+            <p>Upload a plant leaf image showing symptoms.</p>
+        </div>
+
+        <div class="step">
+            <div class="step-number">2</div>
+            <h3>AI Analysis</h3>
+            <p>Our AI processes the image using deep learning.</p>
+        </div>
+
+        <div class="step">
+            <div class="step-number">3</div>
+            <h3>Get Results</h3>
+            <p>Receive diagnosis and treatment suggestions.</p>
+        </div>
+    </div>
+</section>
+
+<!-- AI Model -->
+<section class="model">
+    <h2>Our AI Model</h2>
+    <div class="model-box">
+        <div class="card">
+            <h4>Architecture</h4>
+            <p>Multi-level neural network</p>
+        </div>
+        <div class="card">
+            <h4>Training Data</h4>
+            <p>Thousands of labeled plant images</p>
+        </div>
+        <div class="card">
+            <h4>Supported Plants</h4>
+            <p>Apple, Tomato, Grape & more</p>
+        </div>
+    </div>
+</section>
+
+<!-- Benefits -->
+<section class="benefits">
+    <h2>Benefits</h2>
+    <div class="benefit-box">
+        <div class="benefit">
+            <img src="https://cdn-icons-png.flaticon.com/512/2909/2909762.png">
+            <h4>Early Detection</h4>
+            <p>Identify diseases before they spread.</p>
+        </div>
+
+        <div class="benefit">
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+            <h4>Cost Effective</h4>
+            <p>Reduce crop loss and treatment costs.</p>
+        </div>
+
+        <div class="benefit">
+            <img src="https://cdn-icons-png.flaticon.com/512/2907/2907240.png">
+            <h4>Sustainable</h4>
+            <p>Minimize unnecessary pesticide use.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 PlantCare AI | Smart Agriculture Solutions
+</footer>
+
+</body>
+</html>
